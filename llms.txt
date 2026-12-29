@@ -1,0 +1,19 @@
+# Bosonic Displacement Area
+
+> One unknown Weyl displacement, one oscillator, no bypass. For fixed dimension d and a fixed closed rectangle of full widths W,H, a single instrument can return the quantum register and estimate both shifts with uniformly vanishing errors as the mean photon budget grows if and only if dWH ≤ 2π, with [Q,P] = i.
+
+## Scientific questions
+
+- [Why does a qubit halve the area?](README.md) introduces the square example and the three regimes.
+- [What is charged?](science/README.md) defines the photon constraint, half-diamond memory error and ordinary summed mean-square shift error. No signal is sent through a spare register.
+- [Why does the upper bound apply beyond lattice codes?](science/converse.md) constructs a coherent label test and a finite Gaussian comparison bound.
+- [How does the code work below threshold?](science/readout.md) gives the Zak isometry, phase correction, exact recovery and matching leading risk 1/(2N).
+- [Why is equality included?](science/boundary.md) resolves endpoint ambiguity using widths stored inside the mode. The logarithmic rate is achievable. Its optimality remains open.
+
+## Study and reproduce
+
+- [Learning route](learning/README.md) starts with a pair of indistinguishable shifts.
+- [Reading bridge](learning/BRIDGE.md) translates the Brady et al. review into the notation here.
+- [Milestones](learning/milestones.md) maps M01–M12 to prerequisites and M13–M30 to the proofs.
+- [Related work](references/RELATED_WORK.md) separates the global range question from known lattice scales, local precision and lossy scalar sensing. See the [bibliography](references/references.bib).
+- [Verification](verification/README.md) describes the finite comparisons and the [executable checks](verification/check_area.py).
