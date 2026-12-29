@@ -1,12 +1,12 @@
 # Understanding the displacement area law
 
-The first twelve milestones connect oscillator kinematics, quantum recovery and the limitations of modular readout. The remaining eighteen reconstruct the converse and both constructions, ending with their different error guarantees. Section and equation numbers for the review refer to the [Brady et al. reading bridge](BRIDGE.md).
+The first twelve milestones connect oscillator kinematics, quantum recovery and the limitations of modular readout. The remaining eighteen reconstruct the range limit, the two lossless constructions and the effect of vacuum loss on precision inside the allowed area. Section and equation numbers for the review refer to the [Brady et al. reading bridge](BRIDGE.md).
 
 ## Background and preliminaries
 
 ### M01 · What does energy buy in an oscillator?
 
-The vacuum contributes one half to each quadrature variance. Express the mean photon budget as a bound on the sum of second moments. This is the starting resource for the [experiment](../science/README.md#experiment). Read II.2.1.
+The vacuum contributes one half to each quadrature variance. Express the mean photon budget as a bound on the sum of second moments. This is the starting resource for the [experiment](../science/README.md#experiment). Read II.2.1 and trace how Example II.7 changes the second moments with a vacuum environment.
 
 ### M02 · How does a displacement act on a wavefunction?
 
@@ -114,14 +114,14 @@ Starting from M06 and M23, reduce the position period to free momentum slack. Lo
 
 Use M21 and M26 to derive a two-sided condition on the true distance to the edge. Compare with a rule that favors the center. Their [endpoint errors](../science/boundary.md#why-a-fixed-position-loses-on-at-most-one-scale) differ even for a perfectly known residue.
 
-### M28 · How does one bad scale become negligible?
+### M28 · How can an oscillator carry several grid scales?
 
-Use M27 to show that a fixed shift lies in at most one bad interval. Bound both errors under a [uniform scale label](../science/boundary.md#why-a-fixed-position-loses-on-at-most-one-scale), keeping the order of averaging and worst-case testing explicit.
+Use M27 to show that a fixed shift lies in at most one bad interval. Average over a [uniform scale label](../science/boundary.md#why-a-fixed-position-loses-on-at-most-one-scale) before taking the worst case. Use M10 to account for smooth truncation, restored orthogonality and the [energy cost](../science/boundary.md#paying-for-the-scale-inside-the-oscillator) of separating the scales inside the oscillator.
 
-### M29 · Where is the choice of scale stored?
+### M29 · How can the same grid tolerate vacuum loss?
 
-Combine M10 and M28. Control the distortion from smooth truncation, restore an isometry and separate the translated supports. Derive the [energy cost](../science/boundary.md#paying-for-the-scale-inside-the-oscillator) of making the label available at the receiver.
+Return to M04 and M20–M24 on a square of side one. Use the [symmetric phase](../science/loss.md) to relate the two quadrature laws. Track both site contraction and vacuum noise. Explain why two parity correlations certify a Bell pair while the actual receiver reads only the remainders.
 
-### M30 · Which tradeoff is now sharp?
+### M30 · Which limits are sharp?
 
-Integrate M19, M25 and M29. Recover the [closed area threshold](../science/README.md#area-theorem), contrast the optimal interior precision with the attainable boundary rate, and explain how an untouched [idler](../references/RELATED_WORK.md#different-ways-of-storing-information) would invalidate the test.
+Combine M19, M25 and M28 to recover the [closed lossless threshold](../science/README.md#area-theorem), the interior optimum and the unresolved rate at equality. Explain why a bypassing [idler](../references/RELATED_WORK.md#different-ways-of-storing-information) changes that problem. For M29, match the two marginal risks at loss $`1/N`$ to the [joint bound](https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/main/science/joint.md) and identify which gain comes from using the known interval after readout.
