@@ -1,6 +1,6 @@
 # Two shifts after loss, with the qubit intact
 
-[Experiment](README.md) · [Zak coordinates](readout.md) · [Joint lower bound and interval correction](https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/main/science/joint.md) · [Numerical checks](../verification/README.md)
+[Experiment](README.md) · [Zak coordinates](readout.md) · [Joint lower bound and interval correction](https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/b2722027556affc2dda7b6798a139444f39531be/science/joint.md) · [Numerical checks](../verification/README.md)
 
 A grid can resolve a shift along each axis and keep a qubit. Attenuation moves the grid sites themselves. Keeping track of that motion gives the sharp precision after loss.
 
@@ -25,7 +25,7 @@ w(t)&=(\sqrt{t+1}-s\sqrt t)^2,\qquad w_*=w(m_*).
 \end{aligned}
 ```
 
-We prove that the two raw residues have the law of independent normal estimates of variance $`w(m)`$ each, reduced modulo $`\sqrt\pi`$, up to exponentially small total variation. Here $`m=\min\{N-1/N,s^2/\lambda\}`$. The small energy reserve changes $`w_*`$ by $`O_c(N^{-3})`$ at most, by differentiating $`w`$ for $`t`$ of order $`N`$. The [companion proof](https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/main/science/joint.md) gives the converse and the correction yielding $`2w_*-8\pi^2w_*^2+o(N^{-2})`$. In particular the optimal leading coefficient is
+We prove that the two raw residues have the law of independent normal estimates of variance $`w(m)`$ each, reduced modulo $`\sqrt\pi`$, up to exponentially small total variation. Here $`m=\min\{N-1/N,s^2/\lambda\}`$. The small energy reserve changes $`w_*`$ by $`O_c(N^{-3})`$ at most, by differentiating $`w`$ for $`t`$ of order $`N`$. The [companion proof](https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/b2722027556affc2dda7b6798a139444f39531be/science/joint.md) gives the converse and the correction yielding $`2w_*-8\pi^2w_*^2+o(N^{-2})`$. In particular the optimal leading coefficient is
 
 ```math
 \lim N\mathcal R_{\rm opt}=
@@ -35,7 +35,9 @@ We prove that the two raw residues have the law of independent normal estimates 
 \end{cases}
 ```
 
-This is a fixed interior square. It leaves the lossless area theorem and the question of rates at its boundary separate.
+The obstruction at $`c=1`$ has a short explanation. For a fixed input, displacing the vacuum port by $`\sqrt N z`$ produces the same received state as the desired shift after loss. Every estimate then comes from a measurement on a single coherent state. Its two parameter derivatives, after removing global phases, differ by multiplication by $`i`$. The sum of their classical Fisher informations is at most $`2N`$. Integration by parts with a product cosine-squared prior gives the stated lower bound even for biased estimates.
+
+The unit square lies strictly inside the qubit cell. The proof uses that fixed margin and leaves rates at the area boundary open.
 
 ## One symmetric packet
 

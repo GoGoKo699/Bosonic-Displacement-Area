@@ -9,6 +9,7 @@
 - [Why does the upper bound apply beyond lattice codes?](science/converse.md) constructs a coherent label test and a finite Gaussian comparison bound.
 - [How does the code work below threshold?](science/readout.md) gives the Zak isometry, phase correction, exact recovery and matching leading risk 1/(2N).
 - [Why is equality included?](science/boundary.md) resolves endpoint ambiguity using widths stored inside the mode. The logarithmic rate is achievable. Its optimality remains open.
+- [Two shifts after vacuum loss](science/loss.md) fixes one qubit and a unit square. It gives the modular construction, Gaussian law and logical guarantee. The linked joint converse gives the sharp coefficient 2 at loss 1/N and the second-order endpoint correction.
 
 ## Study and reproduce
 

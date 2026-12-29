@@ -26,6 +26,6 @@ Take a qubit and a square of **side one**. Its corners leave room inside a syndr
 
 The [symmetric Zak packet](../science/loss.md) adds a common phase $`e^{iry/2}`$ to the encoding above. Exchanging logical bases then gives the same calculation for both quadratures. The receiver reads two remainders. The parities of the corresponding bins test the qubit in two bases in the proof. Recording either parity in the receiver would expose logical information.
 
-At $`\lambda=1/N`$ each remainder has variance $`1/N`$ up to exponentially small errors before clipping. These two marginal laws suffice to add the risks. The [joint lower bound](https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/main/science/joint.md) explains why a single apparatus cannot reduce that leading sum, even if relieved of the memory task.
+At $`\lambda=1/N`$ each remainder has variance $`1/N`$ up to exponentially small errors before clipping. These two marginal laws suffice to add the risks. The [joint lower bound](https://github.com/GoGoKo699/Bosonic-Sensor-Memory-Limit/blob/b2722027556affc2dda7b6798a139444f39531be/science/joint.md) explains why a single apparatus cannot reduce that leading sum, even if relieved of the memory task.
 
 Continue to the [30 milestones](milestones.md) for the dependencies and proof locations.

@@ -63,3 +63,7 @@ The labels in the converse and in the boundary code play different roles. In the
 A bare sensor has $`d=1`$. A square of side two falls below its threshold, but keeping a qubit on the same device makes that square too large. The [converse example](converse.md#an-explicit-gap) quantifies this distinction. A qubit permits a square of side $`\sqrt{\pi}`$, including its edges and corners.
 
 A good local sensitivity need not resolve a full range of shifts. The result is for a fixed rectangle in orthogonal quadratures. A known rotation of the axes is free because it preserves the number operator. The proof makes no claim of sharp sufficiency for other shapes, a rate optimum on the boundary, a hard photon cutoff, or a lossy interrogation. [Related work](../references/RELATED_WORK.md) compares the different physical assumptions.
+
+## A separate experiment with loss
+
+For the closed unit square and $`d=2`$, insert vacuum attenuation of loss fraction $`c/N`$ before the displacement. The [lossy readout](loss.md) has exponentially small logical error and attains the optimal leading summed risk. At $`c=1`$ each of the two raw offsets has variance $`1/N`$ up to exponentially small errors. The proof keeps both original grid periods and uses the signs of alternating bins to check the returned qubit.
