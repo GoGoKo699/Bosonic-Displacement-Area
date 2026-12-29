@@ -10,7 +10,7 @@ a = math.sqrt(math.pi)
 def encode(x, v):
     """Invert the rephased Zak transform for both logical basis vectors."""
     # Smooth cutoff with a flat central region, wholly inside the cell.
-    t = np.clip((abs(x)/a-.25)/.15, 0, 1)
+    t = np.clip((abs(x)/a-.19)/.05, 0, 1)
     with np.errstate(divide="ignore"):
         left, right = np.exp(-1/t), np.exp(-1/(1-t))
     g = np.exp(-x**2/(4*v))*right/(left+right)
@@ -64,6 +64,6 @@ def check(N, c, size=256):
 
 
 if __name__ == "__main__":
-    for budget in (128, 256):
+    for budget in (256, 512):
         for constant in (.5, 1, 2):
             check(budget, constant)
